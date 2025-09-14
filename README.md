@@ -7,7 +7,7 @@
 
 🐍 Official Python command-line client for [tldr pages](https://github.com/tldr-pages/tldr) 📚.
 
-![Tldr Python client displaying the tar page](https://raw.github.com/tldr-pages/tldr-python-client/main/images/tldr-dark.png)
+![TLDR Python client displaying TLDR pages](https://raw.github.com/tldr-pages/tldr-python-client/main/images/tldr-dark.png)
 
 ## Installation
 
